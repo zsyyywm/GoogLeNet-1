@@ -1,0 +1,21 @@
+# Ignore local datasets and caches
+/data/
+/data_cat_dog/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter/plots/temp
+.ipynb_checkpoints/
+*.png
+*.jpg
+*.jpeg
+*.bmp
+
+# Logs
+*.log
+
+# IDE configs
+.idea/
+*.iml
