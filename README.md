@@ -72,23 +72,14 @@ python model_test.py
 4) 单张图片推理：
 在 [model_test.py](model_test.py) 底部有注释示例，按需取消注释并替换图片路径即可。
 
-## 使用 Hugging Face 托管数据集
-将数据集托管到 Hugging Face（推荐），本项目通过同步脚本拉取：
-
-1) 上传到 Hugging Face（数据集仓库），目录结构需包含：
-```
-cat/
-dog/
-```
-2) 本地拉取数据集：
+## 使用 Hugging Face 数据集（cjknk1/cat-dog-images）
+无需自备数据，直接拉取公开数据集：
 ```powershell
 pip install huggingface_hub
-python download_dataset.py --repo <你的用户名>/<数据集仓库> --revision main
-```
-3) 划分并生成 `data/train` 与 `data/test`：
-```powershell
+python download_dataset.py --repo cjknk1/cat-dog-images --revision main
 python data_partitioning.py
 ```
+然后按上面的训练/测试流程运行。
 
 ## 常见问题
 - PowerShell 提示找不到 `conda`：使用 “Conda PowerShell Prompt”，或执行 `<你的conda路径>\Scripts\conda.exe init powershell` 后重开终端。
